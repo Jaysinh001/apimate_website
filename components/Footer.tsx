@@ -1,13 +1,17 @@
 export default function Footer() {
   return (
-    <footer className="py-10 px-6 bg-gray-900 text-center">
-      <p className="text-gray-400 text-sm">
-        © {new Date().getFullYear()} Apimate. All rights reserved.
-      </p>
+    <footer className="bg-[#0B0F14] border-t border-gray-800 py-10 px-6 text-sm">
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-4 text-gray-500 font-mono">
 
-      <p className="text-gray-500 text-xs mt-2">
-        Secure. Local. Developer-first.
-      </p>
+        <span>
+          © {new Date().getFullYear()} apimate
+        </span>
+
+        <span>
+          local-first • secure • developer-first
+        </span>
+
+      </div>
     </footer>
   );
 }
